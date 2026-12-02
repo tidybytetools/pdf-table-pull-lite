@@ -2,6 +2,10 @@
 
 What changed in pdf-table-pull-lite, newest first.
 
+## 1.3.2 - 2026-12-02
+
+- MCP Registry listing: plainer description, an icon, and links to the hosted paid version ([Apify](https://apify.com/tidybytetools/pdf-table-pull?ref=mcp-registry)). No code changes.
+
 ## 1.3.1 - 2026-11-09
 
 - Point Homepage, Documentation, and the MCP Registry websiteUrl at the official product page on [tidybytetools.github.io](https://tidybytetools.github.io/tools/pdf-table-pull/).
