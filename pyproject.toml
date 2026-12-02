@@ -13,7 +13,7 @@ authors = [{name = "Tidy Byte Tools"}]
 requires-python = ">=3.10"
 dependencies = [
   "pdfplumber>=0.10",
-  "mcp>=1.10,<2",
+  "mcp>=1.10,<3",
 ]
 keywords = ["pdf", "table", "csv", "extract", "pdf-to-csv", "pdfplumber", "cli", "mcp", "mcp-server"]
 classifiers = [
