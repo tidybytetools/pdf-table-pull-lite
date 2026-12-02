@@ -12,7 +12,7 @@
 [![Tests](https://github.com/tidybytetools/pdf-table-pull-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/pdf-table-pull-lite/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/pdf-table-pull-lite/blob/main/LICENSE)
 [![Version](https://img.shields.io/github/v/release/tidybytetools/pdf-table-pull-lite?label=version)](https://github.com/tidybytetools/pdf-table-pull-lite/releases)
-[![Apify](https://apify.com/actor-badge?actor=tidybytetools/pdf-table-pull)](https://apify.com/tidybytetools/pdf-table-pull)
+[![Apify](https://apify.com/actor-badge?actor=tidybytetools/pdf-table-pull)](https://apify.com/tidybytetools/pdf-table-pull?ref=readme)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tidybytetools/pdf-table-pull-lite)
 
 **Free. No API key. Runs on your own computer, so your PDFs stay with you.**
