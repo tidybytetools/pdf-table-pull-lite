@@ -43,7 +43,7 @@ Also searched as: ES: extraer tablas de PDF, PDF a CSV / PT: extrair tabelas de 
 
 ## Links
 
-- **[Website](https://tidybytetools.github.io/tools/pdf-table-pull/)** — product page with prices and options
+- **[Website](https://tidybytetools.com/tools/pdf-table-pull/)** — product page with prices and options
 - **[Apify (no-install cloud version)](https://apify.com/tidybytetools/pdf-table-pull?ref=readme)** — pay only for what you use
 - **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/hkxqxh)** — Excel output, scanned PDFs, tables joined across pages
 
