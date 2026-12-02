@@ -19,6 +19,8 @@
 
 A tool that pulls the tables out of a text PDF and saves each one as a CSV file.
 
+Need it in the cloud with no install? The pay-per-use version is on [Apify](https://apify.com/tidybytetools/pdf-table-pull?ref=readme).
+
 ## Example
 
 From a real text PDF (`ruled.pdf` in the tests folder), the first table was saved as this CSV:
@@ -42,7 +44,7 @@ Also searched as: ES: extraer tablas de PDF, PDF a CSV / PT: extrair tabelas de 
 ## Links
 
 - **[Website](https://tidybytetools.github.io/tools/pdf-table-pull/)** — product page with prices and options
-- **[Apify (no-install cloud version)](https://apify.com/tidybytetools/pdf-table-pull)** — pay only for what you use
+- **[Apify (no-install cloud version)](https://apify.com/tidybytetools/pdf-table-pull?ref=readme)** — pay only for what you use
 - **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/hkxqxh)** — Excel output, scanned PDFs, tables joined across pages
 
 <!-- mcp-name: io.github.tidybytetools/pdf-table-pull-lite -->
