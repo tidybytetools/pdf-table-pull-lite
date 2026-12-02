@@ -48,6 +48,7 @@ Also searched as: ES: extraer tablas de PDF, PDF a CSV / PT: extrair tabelas de 
 - **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/hkxqxh)** — Excel output, scanned PDFs, tables joined across pages
 
 <!-- mcp-name: io.github.tidybytetools/pdf-table-pull-lite -->
+<!-- mcp-name: com.tidybytetools/pdf-table-pull-lite -->
 
 ## Install
 
