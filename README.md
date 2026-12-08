@@ -9,6 +9,9 @@
 
 # pdf-table-pull-lite
 
+**Install in Claude Code:** `claude mcp add pdf-table-pull-lite -- uvx pdf-table-pull-lite mcp`  
+**Use it when you ask:** "Pull the tables out of this PDF as CSV."
+
 [![Tests](https://github.com/tidybytetools/pdf-table-pull-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/pdf-table-pull-lite/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/pdf-table-pull-lite/blob/main/LICENSE)
 [![Version](https://img.shields.io/github/v/release/tidybytetools/pdf-table-pull-lite?label=version)](https://github.com/tidybytetools/pdf-table-pull-lite/releases)
