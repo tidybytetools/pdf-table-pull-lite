@@ -41,7 +41,7 @@ The same file also had 3 more tables. The tool writes one CSV file per table. Sc
 
 ![A terminal run of pdf-table-pull-lite pulling the first table from a PDF into a CSV file](docs/demo.gif)
 
-Need Excel output, scanned PDFs or tables joined across pages? The paid version does that: **[pdf-table-pull on Gumroad](https://tidybyte.gumroad.com/l/hkxqxh)**
+Need Excel output, scanned PDFs or tables joined across pages? The paid version does that: **[pdf-table-pull on Gumroad](https://tidybyte.gumroad.com/l/hkxqxh?utm_source=github&utm_medium=readme&utm_campaign=pdf-table-pull-lite)**
 
 Runs on your own computer, so your PDFs are never uploaded anywhere. MIT license. Python 3.10 or newer, on Windows, Mac and Linux.
 
@@ -49,9 +49,9 @@ Also searched as: ES: extraer tablas de PDF, PDF a CSV / PT: extrair tabelas de 
 
 ## Links
 
-- **[Website](https://tidybytetools.com/tools/pdf-table-pull/)** — product page with prices and options
+- **[Website](https://tidybytetools.com/tools/pdf-table-pull/?utm_source=github&utm_medium=readme&utm_campaign=pdf-table-pull-lite)** — product page with prices and options
 - **[Apify (no-install cloud version)](https://apify.com/tidybytetools/pdf-table-pull?ref=readme)** — pay only for what you use
-- **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/hkxqxh)** — Excel output, scanned PDFs, tables joined across pages
+- **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/hkxqxh?utm_source=github&utm_medium=readme&utm_campaign=pdf-table-pull-lite)** — Excel output, scanned PDFs, tables joined across pages
 
 <!-- mcp-name: io.github.tidybytetools/pdf-table-pull-lite -->
 <!-- mcp-name: com.tidybytetools/pdf-table-pull-lite -->
@@ -107,7 +107,7 @@ When you run it in a terminal it ends with one short line about the paid version
 
 ## Lite vs paid
 
-| | lite (free) | [pdf-table-pull](https://tidybyte.gumroad.com/l/hkxqxh) |
+| | lite (free) | [pdf-table-pull](https://tidybyte.gumroad.com/l/hkxqxh?utm_source=github&utm_medium=readme&utm_campaign=pdf-table-pull-lite) |
 |---|---|---|
 | Text PDFs, ruled or spaced tables | yes | yes |
 | CSV output | yes | yes |
