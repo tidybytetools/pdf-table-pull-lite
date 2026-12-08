@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tidybytetools/pdf-table-pull-lite",
   "title": "pdf-table-pull-lite",
-  "description": "Free: pull tables out of local PDFs as CSV. Nothing uploaded. Hosted version on Apify.",
+  "description": "Free PDF tables to CSV, local. Use it when you ask: Pull the tables out of this PDF as CSV.",
   "repository": {
     "url": "https://github.com/tidybytetools/pdf-table-pull-lite",
     "source": "github"
@@ -48,7 +48,23 @@
           "url": "https://apify.com/tidybytetools/pdf-table-pull?ref=mcp-registry"
         }
       ],
-      "catalog": "https://tidybytetools.com/tools.json"
+      "catalog": "https://tidybytetools.com/tools.json",
+      "category": "developer-tools",
+      "keywords": [
+        "csv",
+        "data-extraction",
+        "pdf",
+        "pdf-tables",
+        "table-extraction",
+        "gemini-cli-extension",
+        "ai-tools",
+        "developer-tools",
+        "pdf-parser",
+        "pdf-to-csv",
+        "table-extractor"
+      ],
+      "install": "claude mcp add pdf-table-pull-lite -- uvx pdf-table-pull-lite mcp",
+      "use_when": "Pull the tables out of this PDF as CSV."
     }
   }
 }
