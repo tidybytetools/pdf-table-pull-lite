@@ -9,6 +9,11 @@
 
 # pdf-table-pull-lite
 
+<!-- tbt-top-cta -->
+[![Run it hosted, no install](https://img.shields.io/badge/Run%20it%20hosted-no%20install-0b7285?style=for-the-badge)](https://apify.com/tidybytetools/pdf-table-pull?ref=readme_top_button)
+
+**One-line install:** `pipx install pdf-table-pull-lite` (or `pip install pdf-table-pull-lite`). Hosted runs are pay per use on Apify. Apify's free plan includes monthly credit, enough to try it.
+
 **Install in Claude Code:** `claude mcp add pdf-table-pull-lite -- uvx pdf-table-pull-lite mcp`  
 **Use it when you ask:** "Pull the tables out of this PDF as CSV."
 
