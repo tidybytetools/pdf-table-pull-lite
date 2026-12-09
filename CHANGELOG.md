@@ -2,6 +2,10 @@
 
 What changed in pdf-table-pull-lite, newest first.
 
+## 1.3.5 - 2026-12-08
+
+- Fix: a table with only a line under the header and a line at the bottom (no vertical lines) came out as one column of squashed text. Auto mode now falls back to the spacing method when the ruled method finds no table with two or more columns. Found by our own six-PDF test, see the [comparison](https://tidybytetools.com/guides/pdf-table-extractors-tested/). New test and fixture added.
+
 ## 1.3.4 - 2026-12-02
 
 - Every argument of the MCP tools now has a plain description, so AI helpers know what to send. No other changes.

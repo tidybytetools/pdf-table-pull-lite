@@ -11,7 +11,7 @@ Usage:
 """
 import argparse, csv, os, re, sys
 
-__version__ = "1.3.4"
+__version__ = "1.3.5"
 PRO_URL = "https://tidybyte.gumroad.com/l/hkxqxh"
 PRO_LINE = f"Need Excel output, scanned PDFs or tables joined across pages? pdf-table-pull (paid): {PRO_URL}"
 
@@ -68,7 +68,8 @@ def extract(pdf_path, pages=None, strategy="auto"):
                 continue
             if strategy == "auto":
                 found = page.extract_tables(lines)
-                if not any(_clean_table(t) for t in found):
+                # Rules alone (a line under the header, a line at the bottom) can give a 1-column "table". That is not a table.
+                if not any(len(r) >= 2 and len(r[0]) >= 2 for r in map(_clean_table, found) if r):
                     found = page.extract_tables(text)
             else:
                 found = page.extract_tables(lines if strategy == "lines" else text)
