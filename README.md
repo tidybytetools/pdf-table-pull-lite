@@ -21,6 +21,8 @@
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/pdf-table-pull-lite/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/pdf-table-pull-lite)
 [![Glama](https://glama.ai/mcp/servers/tidybytetools/pdf-table-pull-lite/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/pdf-table-pull-lite)
 
+🌐 [English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
 **Free. No API key. Runs on your own computer, so your PDFs stay with you.**
 
 A tool that pulls the tables out of a text PDF and saves each one as a CSV file.
