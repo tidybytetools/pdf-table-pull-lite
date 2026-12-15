@@ -2,6 +2,11 @@
 
 What changed in pdf-table-pull-lite, newest first.
 
+## 1.4.0 - 2026-12-15
+
+- **Much smaller install.** The `mcp` package is now an optional extra: `pip install "pdf-table-pull-lite[mcp]"`. The basic install no longer pulls in about 30 MB of MCP code. The MCP server works the same when the extra is installed. Without it, `pdf-table-pull-lite-mcp` prints what to install and stops.
+- MCP app setups now start the server with `uvx --from "pdf-table-pull-lite[mcp]" pdf-table-pull-lite-mcp`. The old short command `uvx pdf-table-pull-lite mcp` prints the install hint instead of starting.
+
 ## 1.3.5 - 2026-12-08
 
 - Fix: a table with only a line under the header and a line at the bottom (no vertical lines) came out as one column of squashed text. Auto mode now falls back to the spacing method when the ruled method finds no table with two or more columns. Found by our own six-PDF test, see the [comparison](https://tidybytetools.com/guides/pdf-table-extractors-tested/). New test and fixture added.

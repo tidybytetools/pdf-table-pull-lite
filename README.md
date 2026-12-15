@@ -14,7 +14,7 @@
 
 **One-line install:** `pipx install pdf-table-pull-lite` (or `pip install pdf-table-pull-lite`). Hosted runs are pay per use on Apify. Apify's free plan includes monthly credit, enough to try it.
 
-**Install in Claude Code:** `claude mcp add pdf-table-pull-lite -- uvx pdf-table-pull-lite mcp`  
+**Install in Claude Code:** `claude mcp add pdf-table-pull-lite -- uvx --from "pdf-table-pull-lite[mcp]" pdf-table-pull-lite-mcp`  
 **Use it when you ask:** "Pull the tables out of this PDF as CSV."
 
 [![Tests](https://github.com/tidybytetools/pdf-table-pull-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/pdf-table-pull-lite/actions/workflows/tests.yml)
@@ -67,6 +67,12 @@ Also searched as: ES: extraer tablas de PDF, PDF a CSV / PT: extrair tabelas de 
 
 ```
 pip install pdf-table-pull-lite
+```
+
+The basic install is small. The MCP server for your AI app is optional and needs the `mcp` extra, which pulls in a bigger package:
+
+```
+pip install "pdf-table-pull-lite[mcp]"
 ```
 
 Or use pipx, which keeps it in its own space:
@@ -142,15 +148,13 @@ This tool is built on pdfplumber. If you want full control in your own code, use
 
 ## Use it with your AI app (MCP)
 
-There is a small free MCP server built in. It gives your AI app one tool, `extract_pdf_tables`. No API key or account is needed. It needs [uv](https://docs.astral.sh/uv/), which gives you the `uvx` command.
+There is a small free MCP server (it needs the `mcp` extra: `pip install "pdf-table-pull-lite[mcp]"`, or just use the `uvx` command below). It gives your AI app one tool, `extract_pdf_tables`. No API key or account is needed. It needs [uv](https://docs.astral.sh/uv/), which gives you the `uvx` command.
 
 Run it by hand to check it starts (it waits quietly for an app to talk to it):
 
 ```
-uvx --from pdf-table-pull-lite pdf-table-pull-lite-mcp
+uvx --from "pdf-table-pull-lite[mcp]" pdf-table-pull-lite-mcp
 ```
-
-Shorter way to start the same server: `uvx pdf-table-pull-lite mcp`.
 
 Pick your app below and copy the block. Restart the app after you save.
 
@@ -163,7 +167,7 @@ Open **Settings > Developer > Edit Config**. That opens `claude_desktop_config.j
   "mcpServers": {
     "pdf-table-pull-lite": {
       "command": "uvx",
-      "args": ["--from", "pdf-table-pull-lite", "pdf-table-pull-lite-mcp"]
+      "args": ["--from", "pdf-table-pull-lite[mcp]", "pdf-table-pull-lite-mcp"]
     }
   }
 }
@@ -180,7 +184,7 @@ Put the same block in `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` 
   "mcpServers": {
     "pdf-table-pull-lite": {
       "command": "uvx",
-      "args": ["--from", "pdf-table-pull-lite", "pdf-table-pull-lite-mcp"]
+      "args": ["--from", "pdf-table-pull-lite[mcp]", "pdf-table-pull-lite-mcp"]
     }
   }
 }
@@ -196,7 +200,7 @@ VS Code uses `servers`, not `mcpServers`. Put this in `.vscode/mcp.json` in your
     "pdf-table-pull-lite": {
       "type": "stdio",
       "command": "uvx",
-      "args": ["--from", "pdf-table-pull-lite", "pdf-table-pull-lite-mcp"]
+      "args": ["--from", "pdf-table-pull-lite[mcp]", "pdf-table-pull-lite-mcp"]
     }
   }
 }
@@ -205,7 +209,7 @@ VS Code uses `servers`, not `mcpServers`. Put this in `.vscode/mcp.json` in your
 Or add it with one command:
 
 ```
-code --add-mcp '{"name":"pdf-table-pull-lite","type":"stdio","command":"uvx","args":["--from","pdf-table-pull-lite","pdf-table-pull-lite-mcp"]}'
+code --add-mcp '{"name":"pdf-table-pull-lite","type":"stdio","command":"uvx","args":["--from","pdf-table-pull-lite[mcp]","pdf-table-pull-lite-mcp"]}'
 ```
 
 ### Cline
@@ -217,7 +221,7 @@ In the Cline panel, click the **MCP Servers** icon, open **Configure**, then cli
   "mcpServers": {
     "pdf-table-pull-lite": {
       "command": "uvx",
-      "args": ["--from", "pdf-table-pull-lite", "pdf-table-pull-lite-mcp"],
+      "args": ["--from", "pdf-table-pull-lite[mcp]", "pdf-table-pull-lite-mcp"],
       "disabled": false,
       "autoApprove": []
     }
@@ -230,7 +234,7 @@ In the Cline panel, click the **MCP Servers** icon, open **Configure**, then cli
 One command:
 
 ```
-codex mcp add pdf-table-pull-lite -- uvx --from pdf-table-pull-lite pdf-table-pull-lite-mcp
+codex mcp add pdf-table-pull-lite -- uvx --from "pdf-table-pull-lite[mcp]" pdf-table-pull-lite-mcp
 ```
 
 Or add this to `~/.codex/config.toml`:
@@ -238,7 +242,7 @@ Or add this to `~/.codex/config.toml`:
 ```toml
 [mcp_servers.pdf-table-pull-lite]
 command = "uvx"
-args = ["--from", "pdf-table-pull-lite", "pdf-table-pull-lite-mcp"]
+args = ["--from", "pdf-table-pull-lite[mcp]", "pdf-table-pull-lite-mcp"]
 ```
 
 ### Gemini CLI
