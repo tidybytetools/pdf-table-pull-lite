@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.tidybytetools/pdf-table-pull-lite",
+  "name": "com.tidybytetools/pdf-table-pull-lite",
   "title": "pdf-table-pull-lite",
   "description": "Free PDF tables to CSV, local. Use it when you ask: Pull the tables out of this PDF as CSV.",
   "repository": {
