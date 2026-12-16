@@ -107,7 +107,9 @@ Saved: statement_tables/page1_table2.csv
 
 You get one CSV per table, named after its page. The CSVs open straight in Excel (they're saved as UTF-8 with a BOM so accents show correctly).
 
-`--strategy` (`-s`): `lines` is for tables with ruled borders, `text` is for tables lined up by spacing, and `auto` (the default) tries lines first, then text.
+`--strategy` (`-s`): `auto` (the default) finds tables with ruled borders first, then tables with no border lines from how the words line up (3 or more rows in steady columns, so normal paragraphs and two-column text are not mistaken for tables). `lines` is ruled tables only, `text` is borderless only. If [PyMuPDF](https://github.com/pymupdf/PyMuPDF) happens to be installed, it is asked as a second opinion on pages that look like a table we could not read; `fallback=False` in Python turns that off. Big turned or very light watermark text (like `DRAFT`) is ignored.
+
+Python: `from pdf_table_pull_lite import triage` gives a cheap per-page check (text amount, image cover, broken characters) and flags scanned pages.
 
 When you run it in a terminal it ends with one short line about the paid version. `--quiet` turns it off, and it never shows when output is piped or redirected.
 
