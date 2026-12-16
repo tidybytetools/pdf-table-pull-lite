@@ -34,6 +34,17 @@ A tool that pulls the tables out of a text PDF and saves each one as a CSV file.
 
 Need it in the cloud with no install? The pay-per-use version is on [Apify](https://apify.com/tidybytetools/pdf-table-pull?ref=readme).
 
+## Is this the right tool?
+
+**Use it when** your PDF has real text (not a scan) and you want each table as a CSV file from one command, or from an AI app through MCP.
+
+**Skip it when:**
+- The PDF is a scan or photo. This tool skips those pages and tells you which ones. You need OCR (the paid version has it).
+- You want full control over every table setting in code. Use [pdfplumber](https://github.com/jsvine/pdfplumber) or [Camelot](https://github.com/camelot-dev/camelot) directly.
+- The layout is hard (merged cells, tables with no clear columns). Check the CSV by hand, or try a layout-model tool such as [Docling](https://github.com/docling-project/docling), which is a much bigger install.
+
+**Alternative to:** pdfplumber, Camelot and tabula-py, when you want a ready command and a list of skipped scan pages instead of code.
+
 ## Example
 
 From a real text PDF (`ruled.pdf` in the tests folder), the first table was saved as this CSV:
