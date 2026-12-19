@@ -9,6 +9,8 @@
 
 # pdf-table-pull-lite
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tidybytetools-pdf-table-pull-lite-30f5899e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tidybytetools-pdf-table-pull-lite-30f5899e)
+
 <!-- tbt-top-cta -->
 [![Run it hosted, no install](https://img.shields.io/badge/Run%20it%20hosted-no%20install-0b7285?style=for-the-badge)](https://apify.com/tidybytetools/pdf-table-pull?ref=readme_top_button)
 
