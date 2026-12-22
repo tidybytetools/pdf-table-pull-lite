@@ -65,6 +65,16 @@ Runs on your own computer, so your PDFs are never uploaded anywhere. MIT license
 
 Also searched as: ES: extraer tablas de PDF, PDF a CSV / PT: extrair tabelas de PDF / DE: PDF-Tabellen extrahieren / FR: extraire des tableaux PDF / JA: PDFテーブル抽出、PDFをCSVに
 
+## Benchmark
+
+- PDF tables: pdf-table-pull-lite puts 100.0% of table cells in the right place. Docling gets 83.3%, and PyMuPDF find_tables gets 100.0% (a tie with the best).
+
+![Benchmark chart](https://tidybytetools.com/benchmarks/charts/pdf-tables.png)
+
+Where we lose: peak memory (66.1 vs 62.7 for pdfplumber); files per second (31.68 vs 72.29 for Camelot stream).
+
+All numbers, charts, losses and how to rerun it: [tidybytetools.com/benchmarks](https://tidybytetools.com/benchmarks/). Benchmark run: 2026-12-21 17:01 UTC.
+
 ## Links
 
 - **[Website](https://tidybytetools.com/tools/pdf-table-pull/?utm_source=github&utm_medium=readme&utm_campaign=pdf-table-pull-lite)** — product page with prices and options
