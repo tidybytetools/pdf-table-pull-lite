@@ -1,5 +1,5 @@
 import csv, io, os, sys, tempfile, unittest
-from contextlib import redirect_stdout
+from contextlib import redirect_stderr, redirect_stdout
 HERE = os.path.dirname(__file__)
 sys.path.insert(0, os.path.join(HERE, ".."))
 import pdf_table_pull_lite as lite
@@ -7,9 +7,28 @@ F = lambda n: os.path.join(HERE, "fixtures", n)
 
 class Lite(unittest.TestCase):
     def test_pages(self):
-        self.assertEqual(lite.parse_pages("1,3-4", 5), [1, 3, 4])
+        self.assertEqual(lite.parse_pages("1", 5), [1])
+        self.assertEqual(lite.parse_pages("1,3-5", 5), [1, 3, 4, 5])
+        self.assertEqual(lite.parse_pages("-3", 5), [1, 2, 3])
+        self.assertEqual(lite.parse_pages("4-", 5), [4, 5])
         self.assertEqual(lite.parse_pages(None, 2), [1, 2])
         with self.assertRaises(ValueError): lite.parse_pages("9", 3)
+    def test_cli_bad_pages(self):
+        for bad in ("abc", "1-x", "2..3", "5-3"):
+            err = io.StringIO()
+            with redirect_stderr(err): code = lite.main([F("ruled.pdf"), "-p", bad])
+            msg = err.getvalue()
+            self.assertEqual(code, 1)
+            self.assertIn(f"--pages value '{bad}'", msg)
+            self.assertIn("1,3-5", msg)
+            self.assertNotIn("invalid literal", msg)
+            self.assertNotIn("Traceback", msg)
+    def test_cli_valid_pages_forms(self):
+        for spec in ("1", "1,3-4", "-3", "4-"):
+            with tempfile.TemporaryDirectory() as d:
+                out = io.StringIO()
+                with redirect_stdout(out): code = lite.main([F("bench/05-long-multipage.pdf"), "-o", d, "-p", spec])
+                self.assertEqual(code, 0)
     def test_ruled_tables(self):
         tables, scanned = lite.extract(F("ruled.pdf"))
         self.assertEqual(scanned, [])
