@@ -26,11 +26,17 @@ def parse_pages(spec, total):
         part = part.strip()
         if not part:
             continue
-        if "-" in part:
-            a, b = part.split("-", 1)
-            pages.extend(range(int(a) if a else 1, (int(b) if b else total) + 1))
-        else:
-            pages.append(int(part))
+        try:
+            if "-" in part:
+                a, b = part.split("-", 1)
+                start, end = (int(a) if a else 1), (int(b) if b else total)
+            else:
+                start = end = int(part)
+        except ValueError:
+            raise ValueError(f"--pages value '{part}' is not a page number or range. Use a form like 1,3-5.") from None
+        if start > end:
+            raise ValueError(f"--pages value '{part}' is a backwards range. Use a form like 1,3-5.")
+        pages.extend(range(start, end + 1))
     bad = [p for p in pages if p < 1 or p > total]
     if bad:
         raise ValueError(f"page {bad[0]} is out of range (PDF has {total} pages)")
