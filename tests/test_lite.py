@@ -6,6 +6,22 @@ import pdf_table_pull_lite as lite
 F = lambda n: os.path.join(HERE, "fixtures", n)
 
 class Lite(unittest.TestCase):
+    def test_non_pdf_and_missing_file(self):
+        from contextlib import redirect_stderr
+        with tempfile.TemporaryDirectory() as folder:
+            path = os.path.join(folder, "notes.txt")
+            with open(path, "w") as f:
+                f.write("plain text")
+            err = io.StringIO()
+            with redirect_stderr(err):
+                self.assertEqual(lite.main([path]), 1)
+            self.assertIn(f"{path} is not a PDF file", err.getvalue())
+            os.remove(path)
+            err = io.StringIO()
+            with redirect_stderr(err):
+                self.assertEqual(lite.main([path]), 1)
+            self.assertIn(f"file not found: {path}", err.getvalue())
+
     def test_pages(self):
         self.assertEqual(lite.parse_pages("1,3-4", 5), [1, 3, 4])
         self.assertEqual(lite.parse_pages(None, 2), [1, 2])

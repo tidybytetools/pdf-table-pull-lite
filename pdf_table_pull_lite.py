@@ -380,7 +380,14 @@ def main(argv=None):
     try:
         if not os.path.isfile(a.pdf):
             raise FileNotFoundError(f"file not found: {a.pdf}")
-        tables, scanned = extract(a.pdf, a.pages, a.strategy)
+        from pdfminer.pdfparser import PDFSyntaxError
+        try:
+            tables, scanned = extract(a.pdf, a.pages, a.strategy)
+        except Exception as exc:
+            # Newer pdfplumber versions wrap the original pdfminer error.
+            if not isinstance(exc, PDFSyntaxError) and not isinstance(exc.__context__, PDFSyntaxError):
+                raise
+            raise ValueError(f"{a.pdf} is not a PDF file (or the PDF is damaged).") from exc
         files = write_csv(tables, a.output or os.path.splitext(a.pdf)[0] + "_tables")
         print(f"Found {len(tables)} table(s).")
         for t in tables:
